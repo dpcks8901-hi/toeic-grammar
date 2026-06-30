@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="토익문법">
+<meta name="theme-color" content="#f3ecdd">
+<link rel="apple-touch-icon" href="icon.png">
+<title>토익문법 암기 · 명사와 대명사</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Gowun+Dodum&family=Spline+Sans+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3ecdd; --card:#fffdf6; --ink:#2c2620; --muted:#9a8f7c; --line:#e7dcc6;
+  --accent:#c9663d; --accent-soft:#f4ddcd;
+  --green:#5b9b6b; --clay:#cb5a4f; --amber:#d39a3c;
+  --shadow:0 14px 34px -20px rgba(70,52,30,.4);
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:"Gowun Dodum",sans-serif;color:var(--ink);background:var(--paper);
+  background-image:radial-gradient(120% 70% at 50% -8%,#fbf6ea 0%,rgba(251,246,234,0) 55%);
+  line-height:1.6;padding-bottom:60px}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.04;z-index:1;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.wrap{max-width:680px;margin:0 auto;padding:0 18px;position:relative;z-index:2}
+
+header{padding:46px 0 14px}
+.kick{font-family:"Spline Sans Mono",monospace;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{font-family:"Fraunces",serif;font-weight:600;font-size:clamp(34px,9vw,50px);line-height:1;letter-spacing:-.02em;margin:6px 0 10px}
+h1 em{font-style:italic;color:var(--accent);font-weight:500}
+.hint{color:var(--muted);font-size:14px}
+.hint b{color:var(--accent)}
+
+.tools{position:sticky;top:0;z-index:9;display:flex;gap:8px;padding:12px 0;margin-top:6px;background:linear-gradient(var(--paper) 70%,rgba(243,236,221,0))}
+.tbtn{font-family:inherit;font-size:13.5px;padding:9px 15px;border-radius:99px;cursor:pointer;border:1.5px solid var(--line);background:var(--card);color:var(--ink);transition:.15s;box-shadow:var(--shadow)}
+.tbtn.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.tbtn:active{transform:scale(.97)}
+
+section{margin-top:30px}
+.sec-h{display:flex;align-items:baseline;gap:10px;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.sec-h .no{font-family:"Spline Sans Mono",monospace;font-size:13px;color:var(--accent);font-weight:600}
+.sec-h h2{font-family:"Fraunces",serif;font-size:26px;font-weight:600}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 18px 16px;margin-bottom:14px;box-shadow:var(--shadow)}
+.card .ttl{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:3px}
+.card .ttl h3{font-size:16.5px}
+.cnt{font-family:"Spline Sans Mono",monospace;font-size:12px;font-weight:600;color:#fff;background:var(--accent);padding:2px 9px;border-radius:99px}
+.tag{font-family:"Spline Sans Mono",monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:3px 7px;border-radius:6px;background:var(--accent-soft);color:var(--accent)}
+.card .sub{font-size:12.5px;color:var(--muted);margin:2px 0 13px}
+
+/* feature-group recall list: 뜻 → 빈칸 */
+.fill{list-style:none;counter-reset:f;display:flex;flex-direction:column;gap:4px}
+.fill li{counter-increment:f;display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.fill li::before{content:counter(f);font-family:"Spline Sans Mono",monospace;font-size:11px;color:var(--muted);width:16px;flex:none;text-align:center}
+.fill .cue{font-size:14.5px;color:#5d5446;flex:none;min-width:96px}
+.fill .dots{flex:1;border-bottom:1px dotted var(--line);align-self:flex-end;margin-bottom:6px;min-width:10px}
+@media(min-width:560px){.twocol .fill{display:grid;grid-template-columns:1fr 1fr;column-gap:26px}}
+
+/* 청킹(덩어리) */
+.chunk{margin-top:13px}
+.chunk:first-of-type{margin-top:6px}
+.ch-h{font-size:13.5px;font-weight:600;color:var(--accent);display:flex;align-items:center;gap:7px;margin-bottom:3px}
+.ch-h span{font-family:"Spline Sans Mono",monospace;font-size:10px;color:#fff;background:var(--accent);border-radius:99px;padding:1px 7px}
+.bigtag{display:inline-block;font-size:13px;font-weight:600;color:#7a3d23;background:var(--accent-soft);
+  border-radius:8px;padding:6px 12px;margin-bottom:6px}
+
+/* rule list (개념, 안 가림) */
+.rule{list-style:none;display:flex;flex-direction:column;gap:9px}
+.rule li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px}
+.rule li .b{font-family:"Spline Sans Mono",monospace;color:var(--accent);font-weight:600;flex:none;min-width:16px}
+.kw{color:var(--ink);font-weight:600}
+.eg{font-family:"Fraunces",serif;font-style:italic;color:#6b6253;font-size:13.5px}
+
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+th,td{padding:8px 6px;text-align:center;border:1px solid var(--line)}
+th{background:#f1e7d4;font-weight:600;font-size:12.5px;color:#6b6253}
+td.lab{background:#faf4e6;font-weight:600;font-size:13px}
+.pair th.p1{color:var(--green)}.pair th.p2{color:var(--clay)}
+
+/* 빈칸 키 (균일 폭, 길이 안 흘림) */
+.k{font-family:"Fraunces",serif;font-weight:500;cursor:pointer;display:inline-block;text-align:center;
+  vertical-align:middle;transition:.15s;border-radius:5px}
+.k:not(.show){color:transparent;width:104px;height:1.5em;border-bottom:2px solid var(--accent);overflow:hidden;white-space:nowrap}
+.k:not(.show):hover{background:var(--accent-soft)}
+.k.show{color:var(--accent);background:var(--accent-soft);padding:1px 7px;width:auto;border-bottom:none}
+.k.ox:not(.show){width:34px}
+td .k:not(.show){width:88px}
+.fill .k{margin-left:auto}
+
+.note{font-size:13px;color:var(--muted);margin-top:11px;padding:8px 12px;background:#f6efe0;border-left:3px solid var(--amber);border-radius:6px}
+.note b{color:var(--ink)}
+.star{color:var(--clay);font-family:"Spline Sans Mono",monospace;font-size:10px}
+footer{text-align:center;color:var(--muted);font-family:"Spline Sans Mono",monospace;font-size:11px;letter-spacing:.05em;padding:34px 0 10px}
+</style>
+<style>
+body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+.wrap{padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+.tools{padding-top:calc(12px + env(safe-area-inset-top))}
+.homelink{font-family:inherit;font-size:13.5px;padding:9px 14px;border-radius:99px;cursor:pointer;
+  border:1.5px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;
+  box-shadow:var(--shadow);display:inline-flex;align-items:center}
+.homelink:active{transform:scale(.97)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kick">TOEIC Grammar · Unit 1</div>
+  <h1>명사와 <em>대명사</em><br>필수암기</h1>
+  <p class="hint"><b>뜻만 보고 영어를 떠올린 뒤</b> 빈칸을 탭해 확인. 그룹마다 <b>개수</b>가 단서예요 — 다 떠올렸나?</p>
+</header>
+
+<div class="tools"><a class="homelink" href="index.html">← 목차</a>
+  <button class="tbtn on" id="maskBtn">🙈 전부 가리기</button>
+  <button class="tbtn" id="revealBtn">👁 전부 보기</button>
+</div>
+
+<!-- ============ 명사 ============ -->
+<section>
+  <div class="sec-h"><span class="no">PART 1</span><h2>명사 (Noun)</h2></div>
+
+  <div class="card">
+    <div class="ttl"><h3>명사 자리 1초 공식</h3><span class="tag">개념</span></div>
+    <p class="sub">빈칸이 아래 모양이면 답은 무조건 명사.</p>
+    <ul class="rule">
+      <li><span class="b">①</span><span>관사 + <span class="kw">명사</span> + 전치사 &nbsp;<span class="eg">the purpose of</span></span></li>
+      <li><span class="b">②</span><span>전치사 + <span class="kw">명사</span> + 전치사 &nbsp;<span class="eg">in compliance with</span></span></li>
+      <li><span class="b">③</span><span>관사/소유격 + 부사 + 형용사 + <span class="kw">명사</span></span></li>
+      <li><span class="b">④</span><span>형용사 / 수량사(many) + <span class="kw">명사</span></span></li>
+      <li><span class="b">⑤</span><span><span class="kw">명사</span> + 명사 = 복합명사</span></li>
+    </ul>
+    <p class="note">명사 자리 = <b>주어 · 목적어 · 보어</b>.</p>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>관사 결합표</h3><span class="tag">O/X</span></div>
+    <p class="sub">O인지 X인지 떠올린 뒤 탭.</p>
+    <table>
+      <tr><th>관사</th><th>단수명사</th><th>복수명사</th><th>불가산명사</th></tr>
+      <tr><td class="lab">a / an</td><td><span class="k ox">O</span></td><td><span class="k ox">X</span></td><td><span class="k ox">X</span></td></tr>
+      <tr><td class="lab">the</td><td><span class="k ox">O</span></td><td><span class="k ox">O</span></td><td><span class="k ox">O</span></td></tr>
+    </table>
+    <p class="note"><b>a/an = 단수명사 전용.</b> 복수·불가산엔 ✕. the는 다 ○.</p>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>불가산명사</h3><span class="cnt">12개 = 4덩어리</span><span class="tag">암기</span></div>
+    <p class="sub"><span class="bigtag">전부 a/an·복수(-s) ✕</span><br>영어를 보면 "아, 불가산!" — 의미 덩어리로 묶어서.</p>
+
+    <div class="chunk">
+      <div class="ch-h">정보 · 말 <span>3</span></div>
+      <ul class="fill">
+        <li><span class="cue">정보</span><span class="dots"></span><span class="k">information</span></li>
+        <li><span class="cue">조언</span><span class="dots"></span><span class="k">advice</span></li>
+        <li><span class="cue">소식</span><span class="dots"></span><span class="k">news</span></li>
+      </ul>
+    </div>
+    <div class="chunk">
+      <div class="ch-h">살림 · 짐 <span>4</span></div>
+      <ul class="fill">
+        <li><span class="cue">가구</span><span class="dots"></span><span class="k">furniture</span></li>
+        <li><span class="cue">장비</span><span class="dots"></span><span class="k">equipment</span></li>
+        <li><span class="cue">수하물</span><span class="dots"></span><span class="k">luggage</span></li>
+        <li><span class="cue">문구류</span><span class="dots"></span><span class="k">stationery</span></li>
+      </ul>
+    </div>
+    <div class="chunk">
+      <div class="ch-h">상품 · 농산 <span>2</span></div>
+      <ul class="fill">
+        <li><span class="cue">상품</span><span class="dots"></span><span class="k">merchandise</span></li>
+        <li><span class="cue">농산물</span><span class="dots"></span><span class="k">produce</span></li>
+      </ul>
+    </div>
+    <div class="chunk">
+      <div class="ch-h">돈 · 도움 · 접근 <span>3</span></div>
+      <ul class="fill">
+        <li><span class="cue">자금 제공</span><span class="dots"></span><span class="k">funding</span></li>
+        <li><span class="cue">지원</span><span class="dots"></span><span class="k">assistance</span></li>
+        <li><span class="cue">접근</span><span class="dots"></span><span class="k">access</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>헷갈리는 가산 ↔ 불가산 짝</h3><span class="cnt">4쌍</span><span class="tag">함정</span></div>
+    <table class="pair">
+      <tr><th>뜻</th><th class="p1">가산 (셀 수 ○)</th><th class="p2">불가산 (셀 수 ✕)</th></tr>
+      <tr><td class="lab">일 / 업무</td><td><span class="k">task</span></td><td><span class="k">work</span></td></tr>
+      <tr><td class="lab">허가</td><td><span class="k">permit</span></td><td><span class="k">permission</span></td></tr>
+      <tr><td class="lab">증명</td><td><span class="k">certificate</span></td><td><span class="k">certification</span></td></tr>
+      <tr><td class="lab">좌석</td><td><span class="k">seat</span></td><td><span class="k">seating</span></td></tr>
+    </table>
+    <p class="note">핵심: <b>-ing로 끝나면 셀 수 없다</b> (seating).</p>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>사람명사 어미</h3><span class="cnt">6개</span><span class="tag">신호</span></div>
+    <p class="sub">이 어미로 끝나면 "~하는 사람". 6개 떠올리기.</p>
+    <ul class="fill" style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px 16px">
+      <li><span class="k">-ee</span></li><li><span class="k">-er</span></li><li><span class="k">-or</span></li>
+      <li><span class="k">-ist</span></li><li><span class="k">-ent</span></li><li><span class="k">-ant</span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>사람명사 ↔ 사물·추상명사</h3><span class="cnt">10쌍</span><span class="tag">짝</span></div>
+    <p class="sub">빈칸이 '사람'이냐 '개념'이냐로 갈린다.</p>
+    <table class="pair">
+      <tr><th>뜻</th><th class="p1">사람</th><th class="p2">사물·추상</th></tr>
+      <tr><td class="lab">지원 / 신청</td><td><span class="k">applicant</span></td><td><span class="k">application</span></td></tr>
+      <tr><td class="lab">조수 / 보조</td><td><span class="k">assistant</span></td><td><span class="k">assistance</span></td></tr>
+      <tr><td class="lab">참가 / 참여</td><td><span class="k">participant</span></td><td><span class="k">participation</span></td></tr>
+      <tr><td class="lab">통신원 / 서신</td><td><span class="k">correspondent</span></td><td><span class="k">correspondence</span></td></tr>
+      <tr><td class="lab">경영자 / 경영</td><td><span class="k">manager</span></td><td><span class="k">management</span></td></tr>
+      <tr><td class="lab">투자자 / 투자</td><td><span class="k">investor</span></td><td><span class="k">investment</span></td></tr>
+      <tr><td class="lab">설립자 / 설립</td><td><span class="k">founder</span></td><td><span class="k">foundation</span></td></tr>
+      <tr><td class="lab">건축가 / 건축</td><td><span class="k">architect</span></td><td><span class="k">architecture</span></td></tr>
+      <tr><td class="lab">후보 / 입후보</td><td><span class="k">candidate</span></td><td><span class="k">candidacy</span></td></tr>
+      <tr><td class="lab">제조업자 / 제조</td><td><span class="k">manufacturer</span></td><td><span class="k">manufacturing</span></td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>어미 <span style="font-family:Fraunces;font-style:italic">-al</span> 인데 명사</h3><span class="cnt">3개</span><span class="tag">함정</span></div>
+    <ul class="fill">
+      <li><span class="cue">제안(서)</span><span class="dots"></span><span class="k">proposal</span></li>
+      <li><span class="cue">도착</span><span class="dots"></span><span class="k">arrival</span></li>
+      <li><span class="cue">승인</span><span class="dots"></span><span class="k">approval</span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>어미 <span style="font-family:Fraunces;font-style:italic">-ive</span> 인데 명사</h3><span class="cnt">4개</span><span class="tag">함정</span></div>
+    <ul class="fill">
+      <li><span class="cue">발의·계획</span><span class="dots"></span><span class="k">initiative</span></li>
+      <li><span class="cue">대안</span><span class="dots"></span><span class="k">alternative</span></li>
+      <li><span class="cue">목표·목적</span><span class="dots"></span><span class="k">objective</span></li>
+      <li><span class="cue">대표자</span><span class="dots"></span><span class="k">representative</span></li>
+    </ul>
+  </div>
+
+  <div class="card twocol">
+    <div class="ttl"><h3>복합명사</h3><span class="cnt">10개</span><span class="tag">암기</span> <span class="star">★교안 가림—강의노트 대조</span></div>
+    <ul class="fill">
+      <li><span class="cue">사무용품</span><span class="dots"></span><span class="k">office supplies</span></li>
+      <li><span class="cue">고객 만족</span><span class="dots"></span><span class="k">customer satisfaction</span></li>
+      <li><span class="cue">공석</span><span class="dots"></span><span class="k">job opening</span></li>
+      <li><span class="cue">마케팅 전략</span><span class="dots"></span><span class="k">marketing strategy</span></li>
+      <li><span class="cue">만료일</span><span class="dots"></span><span class="k">expiration date</span></li>
+      <li><span class="cue">이자율</span><span class="dots"></span><span class="k">interest rate</span></li>
+      <li><span class="cue">안전 규정</span><span class="dots"></span><span class="k">safety regulations</span></li>
+      <li><span class="cue">조립 라인</span><span class="dots"></span><span class="k">assembly line</span></li>
+      <li><span class="cue">매출 수치</span><span class="dots"></span><span class="k">sales figures</span></li>
+      <li><span class="cue">시상식</span><span class="dots"></span><span class="k">award ceremony</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 대명사 ============ -->
+<section>
+  <div class="sec-h"><span class="no">PART 2</span><h2>대명사 (Pronoun)</h2></div>
+
+  <div class="card">
+    <div class="ttl"><h3>인칭대명사 표</h3><span class="tag">암기</span></div>
+    <p class="sub">주격만 보임. 어려운 <b>소유대명사·재귀</b> 빈칸 채우기.</p>
+    <table>
+      <tr><th>주격</th><th>소유격</th><th>목적격</th><th>소유대명사</th><th>재귀</th></tr>
+      <tr><td class="lab">I</td><td><span class="k">my</span></td><td><span class="k">me</span></td><td><span class="k">mine</span></td><td><span class="k">myself</span></td></tr>
+      <tr><td class="lab">you</td><td><span class="k">your</span></td><td><span class="k">you</span></td><td><span class="k">yours</span></td><td><span class="k">yourself</span></td></tr>
+      <tr><td class="lab">he</td><td><span class="k">his</span></td><td><span class="k">him</span></td><td><span class="k">his</span></td><td><span class="k">himself</span></td></tr>
+      <tr><td class="lab">she</td><td><span class="k">her</span></td><td><span class="k">her</span></td><td><span class="k">hers</span></td><td><span class="k">herself</span></td></tr>
+      <tr><td class="lab">it</td><td><span class="k">its</span></td><td><span class="k">it</span></td><td><span class="k">—</span></td><td><span class="k">itself</span></td></tr>
+      <tr><td class="lab">we</td><td><span class="k">our</span></td><td><span class="k">us</span></td><td><span class="k">ours</span></td><td><span class="k">ourselves</span></td></tr>
+      <tr><td class="lab">they</td><td><span class="k">their</span></td><td><span class="k">them</span></td><td><span class="k">theirs</span></td><td><span class="k">themselves</span></td></tr>
+    </table>
+    <p class="note"><b>it은 소유대명사 없음(—).</b> 복수 재귀 -selves, <b>themselves</b>(theirselves ✕).</p>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>소유격 vs 소유대명사</h3><span class="tag">개념</span></div>
+    <ul class="rule">
+      <li><span class="b">·</span><span>소유격(my·his·her) <span class="kw">뒤에 명사 필수</span> &nbsp;<span class="eg">my résumé</span></span></li>
+      <li><span class="b">·</span><span>소유대명사(mine·his·hers) = <span class="kw">명사 자리 통째로 대신</span> &nbsp;<span class="eg">The laptop is mine.</span></span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>재귀대명사 2용법</h3><span class="cnt">2개</span><span class="tag">용법</span></div>
+    <ul class="rule">
+      <li><span class="b">①</span><span><span class="kw">재귀용법</span> — 주어=목적어, 생략 <b>불가</b> &nbsp;<span class="eg">He praised himself.</span></span></li>
+      <li><span class="b">②</span><span><span class="kw">강조용법</span> — 완전한 문장 뒤 부사처럼, 생략 <b>가능</b> &nbsp;<span class="eg">She handled it herself.</span></span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>지시대명사</h3><span class="tag">수일치</span></div>
+    <ul class="rule">
+      <li><span class="b">·</span><span>this/these(이) · that/those(그) — 주어면 <span class="kw">동사 수일치</span></span></li>
+      <li><span class="b">·</span><span><span class="kw">those who + 복수동사</span> = "~하는 사람들" &nbsp;<span class="eg">Those who complete…</span></span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>부정대명사 one · another · other</h3><span class="tag">구별</span></div>
+    <ul class="rule">
+      <li><span class="b">·</span><span><span class="kw">one</span> = 앞 명사와 같은 종류의 불특정 하나</span></li>
+      <li><span class="b">·</span><span><span class="kw">another</span> = an+other = 또 다른 하나</span></li>
+      <li><span class="b">·</span><span><span class="kw">other</span> = 형용사(나머지의) &nbsp;/&nbsp; <span class="kw">one another</span> = each other(서로서로)</span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>some vs any</h3><span class="tag">구별</span></div>
+    <ul class="rule">
+      <li><span class="b">·</span><span><span class="kw">some</span> = 긍정문 &nbsp;<span class="eg">예외: 권유·제안 의문문도 some</span></span></li>
+      <li><span class="b">·</span><span><span class="kw">any</span> = 부정·의문·조건문(if) &nbsp;<span class="eg">긍정문 any = "무엇이든"</span></span></li>
+    </ul>
+  </div>
+</section>
+
+<footer>made for 찬 · 명동형부 Unit 1 · 뜻 보고 떠올린 뒤 탭</footer>
+</div>
+
+<script>
+  const keys = () => [...document.querySelectorAll('.k')];
+  document.addEventListener('click', e=>{
+    const k = e.target.closest('.k');
+    if(k) k.classList.toggle('show');
+  });
+  const maskBtn = document.getElementById('maskBtn');
+  const revealBtn = document.getElementById('revealBtn');
+  function setAll(show){
+    keys().forEach(k=>k.classList.toggle('show', show));
+    maskBtn.classList.toggle('on', !show);
+    revealBtn.classList.toggle('on', show);
+  }
+  maskBtn.onclick = ()=>setAll(false);
+  revealBtn.onclick = ()=>setAll(true);
+  setAll(false);
+</script>
+</body>
+</html>

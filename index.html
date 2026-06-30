@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="토익문법">
+<meta name="theme-color" content="#f3ecdd">
+<link rel="apple-touch-icon" href="icon.png">
+<title>토익문법 필수암기</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Gowun+Dodum&family=Spline+Sans+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f3ecdd;--card:#fffdf6;--ink:#2c2620;--muted:#9a8f7c;--line:#e7dcc6;--accent:#c9663d;--accent-soft:#f4ddcd;--shadow:0 16px 36px -22px rgba(70,52,30,.45)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:"Gowun Dodum",sans-serif;color:var(--ink);background:var(--paper);min-height:100dvh;
+  background-image:radial-gradient(120% 70% at 50% -8%,#fbf6ea 0%,rgba(251,246,234,0) 55%);line-height:1.6;
+  padding:env(safe-area-inset-top) env(safe-area-inset-right) calc(30px + env(safe-area-inset-bottom)) env(safe-area-inset-left)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.04;z-index:1;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.wrap{max-width:560px;margin:0 auto;padding:0 20px;position:relative;z-index:2}
+header{padding:54px 0 26px}
+.kick{font-family:"Spline Sans Mono",monospace;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{font-family:"Fraunces",serif;font-weight:600;font-size:clamp(38px,11vw,52px);line-height:1;letter-spacing:-.02em;margin:8px 0 12px}
+h1 em{font-style:italic;color:var(--accent);font-weight:500}
+.lede{color:var(--muted);font-size:14.5px;line-height:1.7}
+.units{display:flex;flex-direction:column;gap:12px}
+.unit{display:block;position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;
+  padding:20px 22px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);transition:transform .14s;
+  animation:rise .5s ease both}
+.unit:nth-child(2){animation-delay:.06s}.unit:nth-child(3){animation-delay:.12s}.unit:nth-child(4){animation-delay:.18s}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.unit:active{transform:scale(.985)}
+.uno{font-family:"Spline Sans Mono",monospace;font-size:11px;letter-spacing:.2em;color:var(--accent);font-weight:600}
+.utitle{font-family:"Fraunces",serif;font-size:23px;font-weight:600;margin:3px 0 2px}
+.usub{font-size:13px;color:var(--muted)}
+.arrow{position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:22px;color:var(--accent)}
+.foot{text-align:center;color:var(--muted);font-family:"Spline Sans Mono",monospace;font-size:11px;letter-spacing:.05em;padding:28px 0 8px}
+.tip{margin:22px 0 6px;font-size:12.5px;color:var(--muted);background:#f6efe0;border-left:3px solid #d39a3c;border-radius:6px;padding:9px 13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kick">TOEIC Grammar · 비밀과외</div>
+    <h1>필수암기<br><em>4단원</em></h1>
+    <p class="lede">뜻만 보고 영어를 떠올린 뒤 빈칸을 탭해 확인. 그룹 개수가 단서예요.</p>
+  </header>
+  <div class="units">
+    <a class="unit" href="unit1.html">
+      <div class="uno">UNIT 1</div>
+      <div class="utitle">명사 · 대명사</div>
+      <div class="usub">가산성 · 인칭대명사 · 부정대명사</div>
+      <div class="arrow">→</div>
+    </a>
+    <a class="unit" href="unit2.html">
+      <div class="uno">UNIT 2</div>
+      <div class="utitle">동사 — 수·태·시제</div>
+      <div class="usub">수일치 · 능동/수동 · 시제 단서</div>
+      <div class="arrow">→</div>
+    </a>
+    <a class="unit" href="unit3.html">
+      <div class="uno">UNIT 3</div>
+      <div class="utitle">형용사 · 부사</div>
+      <div class="usub">위치 공식 · 헷갈리는 짝 · 빈도부사</div>
+      <div class="arrow">→</div>
+    </a>
+    <a class="unit" href="unit4.html">
+      <div class="uno">UNIT 4</div>
+      <div class="utitle">전치사 · 접속사</div>
+      <div class="usub">전치사 36 · 상관접속사 · 부사절</div>
+      <div class="arrow">→</div>
+    </a>
+  </div>
+  <p class="tip">📲 아이폰: 공유 → <b>홈 화면에 추가</b>하면 앱처럼 전체화면으로 열려요.</p>
+  <div class="foot">made for 찬 · 명동형부</div>
+</div>
+</body>
+</html>

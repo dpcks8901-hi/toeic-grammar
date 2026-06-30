@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="토익문법">
+<meta name="theme-color" content="#f3ecdd">
+<link rel="apple-touch-icon" href="icon.png">
+<title>토익문법 암기 · 형용사와 부사</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Gowun+Dodum&family=Spline+Sans+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f3ecdd;--card:#fffdf6;--ink:#2c2620;--muted:#9a8f7c;--line:#e7dcc6;
+  --accent:#c9663d;--accent-soft:#f4ddcd;--green:#5b9b6b;--clay:#cb5a4f;--amber:#d39a3c;
+  --shadow:0 14px 34px -20px rgba(70,52,30,.4);}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:"Gowun Dodum",sans-serif;color:var(--ink);background:var(--paper);
+  background-image:radial-gradient(120% 70% at 50% -8%,#fbf6ea 0%,rgba(251,246,234,0) 55%);line-height:1.6;padding-bottom:60px}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.04;z-index:1;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.wrap{max-width:680px;margin:0 auto;padding:0 18px;position:relative;z-index:2}
+header{padding:46px 0 14px}
+.kick{font-family:"Spline Sans Mono",monospace;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{font-family:"Fraunces",serif;font-weight:600;font-size:clamp(34px,9vw,50px);line-height:1;letter-spacing:-.02em;margin:6px 0 10px}
+h1 em{font-style:italic;color:var(--accent);font-weight:500}
+.hint{color:var(--muted);font-size:14px}.hint b{color:var(--accent)}
+.tools{position:sticky;top:0;z-index:9;display:flex;gap:8px;padding:12px 0;margin-top:6px;background:linear-gradient(var(--paper) 70%,rgba(243,236,221,0))}
+.tbtn{font-family:inherit;font-size:13.5px;padding:9px 15px;border-radius:99px;cursor:pointer;border:1.5px solid var(--line);background:var(--card);color:var(--ink);transition:.15s;box-shadow:var(--shadow)}
+.tbtn.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}.tbtn:active{transform:scale(.97)}
+section{margin-top:30px}
+.sec-h{display:flex;align-items:baseline;gap:10px;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.sec-h .no{font-family:"Spline Sans Mono",monospace;font-size:13px;color:var(--accent);font-weight:600}
+.sec-h h2{font-family:"Fraunces",serif;font-size:26px;font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 18px 16px;margin-bottom:14px;box-shadow:var(--shadow)}
+.card .ttl{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:3px}
+.card .ttl h3{font-size:16.5px}
+.cnt{font-family:"Spline Sans Mono",monospace;font-size:12px;font-weight:600;color:#fff;background:var(--accent);padding:2px 9px;border-radius:99px}
+.tag{font-family:"Spline Sans Mono",monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:3px 7px;border-radius:6px;background:var(--accent-soft);color:var(--accent)}
+.card .sub{font-size:12.5px;color:var(--muted);margin:2px 0 13px}
+.fill{list-style:none;counter-reset:f;display:flex;flex-direction:column;gap:4px}
+.fill li{counter-increment:f;display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.fill li::before{content:counter(f);font-family:"Spline Sans Mono",monospace;font-size:11px;color:var(--muted);width:16px;flex:none;text-align:center}
+.fill .cue{font-size:14.5px;color:#5d5446}
+.fill .dots{flex:1;border-bottom:1px dotted var(--line);align-self:flex-end;margin-bottom:6px;min-width:10px}
+.fill .k{margin-left:auto}
+.chunk{margin-top:13px}.chunk:first-of-type{margin-top:6px}
+.ch-h{font-size:13.5px;font-weight:600;color:var(--accent);display:flex;align-items:center;gap:7px;margin-bottom:3px}
+.ch-h span{font-family:"Spline Sans Mono",monospace;font-size:10px;color:#fff;background:var(--accent);border-radius:99px;padding:1px 7px}
+.rule{list-style:none;display:flex;flex-direction:column;gap:9px}
+.rule li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px}
+.rule li .b{font-family:"Spline Sans Mono",monospace;color:var(--accent);font-weight:600;flex:none;min-width:16px}
+.kw{color:var(--ink);font-weight:600}
+.eg{font-family:"Fraunces",serif;font-style:italic;color:#6b6253;font-size:13.5px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+th,td{padding:8px 7px;text-align:center;border:1px solid var(--line)}
+th{background:#f1e7d4;font-weight:600;font-size:12.5px;color:#6b6253}
+td.lab{background:#faf4e6;font-weight:600;font-size:13px;white-space:nowrap}
+.pair th.p1{color:var(--green)}.pair th.p2{color:var(--clay)}
+td.cueL{text-align:left;font-size:13.5px;color:#5d5446}
+.k{font-family:"Fraunces",serif;font-weight:500;cursor:pointer;display:inline-block;text-align:center;vertical-align:middle;transition:.15s;border-radius:5px}
+.k:not(.show){color:transparent;width:104px;height:1.5em;border-bottom:2px solid var(--accent);overflow:hidden;white-space:nowrap}
+.k:not(.show):hover{background:var(--accent-soft)}
+.k.show{color:var(--accent);background:var(--accent-soft);padding:1px 7px;width:auto;border-bottom:none}
+.k.sm:not(.show){width:70px}.k.lg:not(.show){width:150px}
+td .k:not(.show){width:96px}
+.note{font-size:13px;color:var(--muted);margin-top:11px;padding:8px 12px;background:#f6efe0;border-left:3px solid var(--amber);border-radius:6px}
+.note b{color:var(--ink)}
+footer{text-align:center;color:var(--muted);font-family:"Spline Sans Mono",monospace;font-size:11px;letter-spacing:.05em;padding:34px 0 10px}
+</style>
+<style>
+body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+.wrap{padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+.tools{padding-top:calc(12px + env(safe-area-inset-top))}
+.homelink{font-family:inherit;font-size:13.5px;padding:9px 14px;border-radius:99px;cursor:pointer;
+  border:1.5px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;
+  box-shadow:var(--shadow);display:inline-flex;align-items:center}
+.homelink:active{transform:scale(.97)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kick">TOEIC Grammar · Unit 3</div>
+  <h1>형용사와 <em>부사</em></h1>
+  <p class="hint"><b>단서 보고 답 떠올린 뒤</b> 빈칸을 탭. 그룹마다 <b>개수</b>가 단서.</p>
+</header>
+
+<div class="tools"><a class="homelink" href="index.html">← 목차</a>
+  <button class="tbtn on" id="maskBtn">🙈 전부 가리기</button>
+  <button class="tbtn" id="revealBtn">👁 전부 보기</button>
+</div>
+
+<!-- ===== 형용사 ===== -->
+<section>
+  <div class="sec-h"><span class="no">PART 1</span><h2>형용사 (Adjective)</h2></div>
+
+  <div class="card">
+    <div class="ttl"><h3>형용사 위치 3공식</h3><span class="cnt">3개</span><span class="tag">개념</span></div>
+    <p class="sub">생김새 어미: -ful · -able/-ible · -tive/-sive · -ous · -y · -ate · -ive</p>
+    <ul class="rule">
+      <li><span class="b">①</span><span><span class="kw">관사/소유격 + 형용사 + 명사</span> &nbsp;<span class="eg">a successful candidate</span></span></li>
+      <li><span class="b">②</span><span><span class="kw">주격보어</span> (2형식 be·become·remain·seem·stay 뒤) &nbsp;<span class="eg">has become expensive</span></span></li>
+      <li><span class="b">③</span><span><span class="kw">목적격보어</span> (5형식 keep·find·consider·make) &nbsp;<span class="eg">found it informative</span></span></li>
+    </ul>
+    <p class="note">후치수식: <b>possible · impossible · available</b>은 명사 뒤에서 꾸민다.</p>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>수량형용사 수일치</h3><span class="cnt">4그룹</span><span class="tag">함정</span></div>
+    <p class="sub">뒤따르는 명사 종류로 갈린다. 형용사들을 가렸어요.</p>
+    <table>
+      <tr><th>+ 명사 종류</th><th>함께 쓰는 수량형용사</th></tr>
+      <tr><td class="lab">단수명사</td><td><span class="k lg">each, every, another</span></td></tr>
+      <tr><td class="lab">복수명사</td><td><span class="k lg">many, few, several, a number of</span></td></tr>
+      <tr><td class="lab">불가산명사</td><td><span class="k lg">much, little, a little, less</span></td></tr>
+      <tr><td class="lab">복수·불가산</td><td><span class="k lg">all, some, most, a lot of</span></td></tr>
+    </table>
+    <p class="note">예외: <b>every/another + 숫자 + 복수명사</b> = ~마다 / 또 다른 ~ (every 4 years).</p>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>헷갈리는 형용사 짝</h3><span class="cnt">7쌍</span><span class="tag">암기</span></div>
+    <p class="sub">철자 비슷, 뜻 완전 다름. 뜻 보고 영어 떠올리기.</p>
+    <table class="pair">
+      <tr><th>뜻 A</th><th class="p1">단어</th><th>뜻 B</th><th class="p2">단어</th></tr>
+      <tr><td class="cueL">상당한</td><td><span class="k">considerable</span></td><td class="cueL">사려깊은</td><td><span class="k">considerate</span></td></tr>
+      <tr><td class="cueL">비싼</td><td><span class="k">expensive</span></td><td class="cueL">광범위한</td><td><span class="k">expansive</span></td></tr>
+      <tr><td class="cueL">호의적인</td><td><span class="k">favorable</span></td><td class="cueL">가장 좋아하는</td><td><span class="k">favorite</span></td></tr>
+      <tr><td class="cueL">반응하는(to)</td><td><span class="k">responsive</span></td><td class="cueL">책임지는(for)</td><td><span class="k">responsible</span></td></tr>
+      <tr><td class="cueL">성공한</td><td><span class="k">successful</span></td><td class="cueL">연속적인</td><td><span class="k">successive</span></td></tr>
+      <tr><td class="cueL">필적하는</td><td><span class="k">comparable</span></td><td class="cueL">비교의</td><td><span class="k">comparative</span></td></tr>
+      <tr><td class="cueL">믿을만한</td><td><span class="k">reliable</span></td><td class="cueL">의존하는</td><td><span class="k">reliant</span></td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ===== 부사 ===== -->
+<section>
+  <div class="sec-h"><span class="no">PART 2</span><h2>부사 (Adverb)</h2></div>
+
+  <div class="card">
+    <div class="ttl"><h3>부사 자리 Top 11</h3><span class="tag">개념</span></div>
+    <p class="sub">생김새: 형용사+ly. (단, <b>명사+ly = 형용사</b> — friendly·costly·timely·lovely·orderly)</p>
+    <ul class="rule">
+      <li><span class="b">·</span><span><b>부</b>, 주어+동사 (문장 맨 앞) / 주어 <b>부</b> 동사 (사이)</span></li>
+      <li><span class="b">·</span><span><b>부</b> 자동사 <b>부</b> / <b>부</b> 타동사+목적어 <b>부</b></span></li>
+      <li><span class="b">·</span><span>have <b>부</b> p.p · be <b>부</b> p.p · be <b>부</b> -ing · be <b>부</b> 형용사</span></li>
+      <li><span class="b">·</span><span>조동사 <b>부</b> 동사원형 · to <b>부</b> 동사원형 · 관/소 <b>부</b> 형 명</span></li>
+    </ul>
+    <p class="note">핵심: 부사는 <b>명사 빼고 다 꾸민다</b> (동사·형용사·부사·문장 전체).</p>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>헷갈리는 부사 (-ly로 뜻 바뀜)</h3><span class="cnt">4쌍</span><span class="tag">함정</span></div>
+    <table class="pair">
+      <tr><th>형/부 의미</th><th class="p1">단어</th><th>-ly 의미</th><th class="p2">단어</th></tr>
+      <tr><td class="cueL">단단한·열심히</td><td><span class="k sm">hard</span></td><td class="cueL">거의 ~않다</td><td><span class="k sm">hardly</span></td></tr>
+      <tr><td class="cueL">높은·높게</td><td><span class="k sm">high</span></td><td class="cueL">매우, 대단히</td><td><span class="k sm">highly</span></td></tr>
+      <tr><td class="cueL">가까운·가까이</td><td><span class="k sm">close</span></td><td class="cueL">면밀히</td><td><span class="k sm">closely</span></td></tr>
+      <tr><td class="cueL">늦은·늦게</td><td><span class="k sm">late</span></td><td class="cueL">최근에</td><td><span class="k sm">lately</span></td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>부정 빈도부사 "거의 ~않다"</h3><span class="cnt">5개</span><span class="tag">암기</span></div>
+    <p class="sub">전부 "거의 ~않다" 뜻. 5개 떠올리기.</p>
+    <ul class="fill" style="display:grid;grid-template-columns:repeat(2,1fr);gap:4px 16px">
+      <li><span class="k sm">hardly</span></li><li><span class="k sm">rarely</span></li>
+      <li><span class="k sm">seldom</span></li><li><span class="k sm">scarcely</span></li>
+      <li><span class="k sm">barely</span></li>
+    </ul>
+    <p class="note">위치: <b>일반동사 앞</b>, <b>be·조동사 뒤</b>.</p>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>숫자 수식 부사</h3><span class="cnt">4뜻</span><span class="tag">암기</span></div>
+    <p class="sub">숫자 앞에 붙는다. 뜻 보고 영어 떠올리기.</p>
+    <ul class="fill">
+      <li><span class="cue">대략 (6)</span><span class="dots"></span><span class="k lg">approximately, roughly, around, about, almost, nearly</span></li>
+      <li><span class="cue">보다 많은</span><span class="dots"></span><span class="k">over, more than</span></li>
+      <li><span class="cue">보다 적은</span><span class="dots"></span><span class="k">under, less than</span></li>
+      <li><span class="cue">최대 ~까지</span><span class="dots"></span><span class="k sm">up to</span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>명사구·강조 수식 부사</h3><span class="cnt">8개</span><span class="tag">암기</span></div>
+    <ul class="fill">
+      <li><span class="cue">주로</span><span class="dots"></span><span class="k">mainly, largely</span></li>
+      <li><span class="cue">단지</span><span class="dots"></span><span class="k">simply, only, just</span></li>
+      <li><span class="cue">이전에·예전에</span><span class="dots"></span><span class="k sm">formerly</span></li>
+      <li><span class="cue">원래</span><span class="dots"></span><span class="k sm">originally</span></li>
+      <li><span class="cue">한때</span><span class="dots"></span><span class="k sm">once</span></li>
+      <li><span class="cue">명백히</span><span class="dots"></span><span class="k sm">clearly</span></li>
+      <li><span class="cue">거의</span><span class="dots"></span><span class="k sm">almost</span></li>
+      <li><span class="cue">심지어 ~조차</span><span class="dots"></span><span class="k sm">even</span></li>
+    </ul>
+  </div>
+</section>
+
+<footer>made for 찬 · 명동형부 Unit 3 · 뜻 보고 떠올린 뒤 탭</footer>
+</div>
+
+<script>
+  const keys=()=>[...document.querySelectorAll('.k')];
+  document.addEventListener('click',e=>{const k=e.target.closest('.k');if(k)k.classList.toggle('show');});
+  const maskBtn=document.getElementById('maskBtn'),revealBtn=document.getElementById('revealBtn');
+  function setAll(show){keys().forEach(k=>k.classList.toggle('show',show));maskBtn.classList.toggle('on',!show);revealBtn.classList.toggle('on',show);}
+  maskBtn.onclick=()=>setAll(false);revealBtn.onclick=()=>setAll(true);setAll(false);
+</script>
+</body>
+</html>

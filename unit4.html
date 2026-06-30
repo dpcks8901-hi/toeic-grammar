@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="토익문법">
+<meta name="theme-color" content="#f3ecdd">
+<link rel="apple-touch-icon" href="icon.png">
+<title>토익문법 암기 · 전치사와 접속사</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Gowun+Dodum&family=Spline+Sans+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f3ecdd;--card:#fffdf6;--ink:#2c2620;--muted:#9a8f7c;--line:#e7dcc6;
+  --accent:#c9663d;--accent-soft:#f4ddcd;--green:#5b9b6b;--clay:#cb5a4f;--amber:#d39a3c;
+  --shadow:0 14px 34px -20px rgba(70,52,30,.4);}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:"Gowun Dodum",sans-serif;color:var(--ink);background:var(--paper);
+  background-image:radial-gradient(120% 70% at 50% -8%,#fbf6ea 0%,rgba(251,246,234,0) 55%);line-height:1.6;padding-bottom:60px}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.04;z-index:1;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.wrap{max-width:680px;margin:0 auto;padding:0 18px;position:relative;z-index:2}
+header{padding:46px 0 14px}
+.kick{font-family:"Spline Sans Mono",monospace;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{font-family:"Fraunces",serif;font-weight:600;font-size:clamp(32px,8.5vw,48px);line-height:1.02;letter-spacing:-.02em;margin:6px 0 10px}
+h1 em{font-style:italic;color:var(--accent);font-weight:500}
+.hint{color:var(--muted);font-size:14px}.hint b{color:var(--accent)}
+.tools{position:sticky;top:0;z-index:9;display:flex;gap:8px;padding:12px 0;margin-top:6px;background:linear-gradient(var(--paper) 70%,rgba(243,236,221,0))}
+.tbtn{font-family:inherit;font-size:13.5px;padding:9px 15px;border-radius:99px;cursor:pointer;border:1.5px solid var(--line);background:var(--card);color:var(--ink);transition:.15s;box-shadow:var(--shadow)}
+.tbtn.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}.tbtn:active{transform:scale(.97)}
+section{margin-top:30px}
+.sec-h{display:flex;align-items:baseline;gap:10px;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.sec-h .no{font-family:"Spline Sans Mono",monospace;font-size:13px;color:var(--accent);font-weight:600}
+.sec-h h2{font-family:"Fraunces",serif;font-size:24px;font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 18px 16px;margin-bottom:14px;box-shadow:var(--shadow)}
+.card .ttl{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:3px}
+.card .ttl h3{font-size:16.5px}
+.cnt{font-family:"Spline Sans Mono",monospace;font-size:12px;font-weight:600;color:#fff;background:var(--accent);padding:2px 9px;border-radius:99px}
+.tag{font-family:"Spline Sans Mono",monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:3px 7px;border-radius:6px;background:var(--accent-soft);color:var(--accent)}
+.card .sub{font-size:12.5px;color:var(--muted);margin:2px 0 13px}
+.fill{list-style:none;counter-reset:f;display:flex;flex-direction:column;gap:4px}
+.fill li{counter-increment:f;display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.fill li::before{content:counter(f);font-family:"Spline Sans Mono",monospace;font-size:11px;color:var(--muted);width:16px;flex:none;text-align:center}
+.fill .cue{font-size:14px;color:#5d5446}
+.fill .dots{flex:1;border-bottom:1px dotted var(--line);align-self:flex-end;margin-bottom:6px;min-width:10px}
+.fill .k{margin-left:auto}
+.chunk{margin-top:13px}.chunk:first-of-type{margin-top:6px}
+.ch-h{font-size:13.5px;font-weight:600;color:var(--accent);display:flex;align-items:center;gap:7px;margin-bottom:3px}
+.ch-h span{font-family:"Spline Sans Mono",monospace;font-size:10px;color:#fff;background:var(--accent);border-radius:99px;padding:1px 7px}
+.rule{list-style:none;display:flex;flex-direction:column;gap:9px}
+.rule li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px}
+.rule li .b{font-family:"Spline Sans Mono",monospace;color:var(--accent);font-weight:600;flex:none;min-width:16px}
+.kw{color:var(--ink);font-weight:600}
+.eg{font-family:"Fraunces",serif;font-style:italic;color:#6b6253;font-size:13.5px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+th,td{padding:8px 7px;text-align:center;border:1px solid var(--line)}
+th{background:#f1e7d4;font-weight:600;font-size:12.5px;color:#6b6253}
+td.lab{background:#faf4e6;font-weight:600;font-size:13px;white-space:nowrap}
+td.cueL{text-align:left;font-size:13.5px;color:#5d5446}
+.k{font-family:"Fraunces",serif;font-weight:500;cursor:pointer;display:inline-block;text-align:center;vertical-align:middle;transition:.15s;border-radius:5px}
+.k:not(.show){color:transparent;width:104px;height:1.5em;border-bottom:2px solid var(--accent);overflow:hidden;white-space:nowrap}
+.k:not(.show):hover{background:var(--accent-soft)}
+.k.show{color:var(--accent);background:var(--accent-soft);padding:1px 7px;width:auto;border-bottom:none}
+.k.sm:not(.show){width:64px}.k.lg:not(.show){width:160px}
+td .k:not(.show){width:96px}
+.note{font-size:13px;color:var(--muted);margin-top:11px;padding:8px 12px;background:#f6efe0;border-left:3px solid var(--amber);border-radius:6px}
+.note b{color:var(--ink)}
+.big{font-size:13px;font-weight:600;color:#7a3d23;background:var(--accent-soft);border-radius:8px;padding:7px 12px;display:block;margin-top:6px}
+footer{text-align:center;color:var(--muted);font-family:"Spline Sans Mono",monospace;font-size:11px;letter-spacing:.05em;padding:34px 0 10px}
+</style>
+<style>
+body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+.wrap{padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+.tools{padding-top:calc(12px + env(safe-area-inset-top))}
+.homelink{font-family:inherit;font-size:13.5px;padding:9px 14px;border-radius:99px;cursor:pointer;
+  border:1.5px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;
+  box-shadow:var(--shadow);display:inline-flex;align-items:center}
+.homelink:active{transform:scale(.97)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kick">TOEIC Grammar · Unit 4</div>
+  <h1>전치사 · <em>접속사</em></h1>
+  <p class="hint"><b>뜻·용법 보고 떠올린 뒤</b> 빈칸 탭. 그룹 <b>개수</b>가 단서.</p>
+</header>
+
+<div class="tools"><a class="homelink" href="index.html">← 목차</a>
+  <button class="tbtn on" id="maskBtn">🙈 전부 가리기</button>
+  <button class="tbtn" id="revealBtn">👁 전부 보기</button>
+</div>
+
+<!-- ===== 전치사 ===== -->
+<section>
+  <div class="sec-h"><span class="no">PART 1</span><h2>전치사 (Preposition)</h2></div>
+
+  <div class="card">
+    <div class="ttl"><h3>빈출 필수 전치사 — 시간점</h3><span class="cnt">8개</span><span class="tag">암기</span></div>
+    <p class="sub">용법 보고 전치사 떠올리기.</p>
+    <ul class="fill">
+      <li><span class="cue">시각 (4 o'clock)</span><span class="dots"></span><span class="k sm">at</span></li>
+      <li><span class="cue">날짜·요일 (Sunday)</span><span class="dots"></span><span class="k sm">on</span></li>
+      <li><span class="cue">월·계절·연도 (2073)</span><span class="dots"></span><span class="k sm">in</span></li>
+      <li><span class="cue">~전에</span><span class="dots"></span><span class="k sm">before</span></li>
+      <li><span class="cue">~후에</span><span class="dots"></span><span class="k sm">after</span></li>
+      <li><span class="cue">~까지 (완료, submit)</span><span class="dots"></span><span class="k sm">by</span></li>
+      <li><span class="cue">~까지 (지속, open)</span><span class="dots"></span><span class="k sm">until</span></li>
+      <li><span class="cue">~이후 (since 1999)</span><span class="dots"></span><span class="k sm">since</span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>전치사 — 기간 / 장소 / 양보</h3><span class="cnt">12개</span><span class="tag">암기</span></div>
+    <div class="chunk">
+      <div class="ch-h">기간 <span>4</span></div>
+      <ul class="fill">
+        <li><span class="cue">숫자 기간 (three months)</span><span class="dots"></span><span class="k sm">for</span></li>
+        <li><span class="cue">특정 기간 명사 (the seminar)</span><span class="dots"></span><span class="k sm">during</span></li>
+        <li><span class="cue">~이내 (the budget)</span><span class="dots"></span><span class="k sm">within</span></li>
+        <li><span class="cue">~내내·통틀어</span><span class="dots"></span><span class="k sm">throughout</span></li>
+      </ul>
+    </div>
+    <div class="chunk">
+      <div class="ch-h">장소·방향 <span>6</span></div>
+      <ul class="fill">
+        <li><span class="cue">좁은 지점 (the airport)</span><span class="dots"></span><span class="k sm">at</span></li>
+        <li><span class="cue">~로 (방향, the office)</span><span class="dots"></span><span class="k sm">to</span></li>
+        <li><span class="cue">~에서·출처 (Italy)</span><span class="dots"></span><span class="k sm">from</span></li>
+        <li><span class="cue">~통과·수단 (a tunnel)</span><span class="dots"></span><span class="k sm">through</span></li>
+        <li><span class="cue">둘 사이 (A and B)</span><span class="dots"></span><span class="k sm">between</span></li>
+        <li><span class="cue">셋 이상 사이 (the crowds)</span><span class="dots"></span><span class="k sm">among</span></li>
+      </ul>
+    </div>
+    <div class="chunk">
+      <div class="ch-h">양보 <span>2</span></div>
+      <ul class="fill">
+        <li><span class="cue">~없이</span><span class="dots"></span><span class="k sm">without</span></li>
+        <li><span class="cue">~에도 불구하고</span><span class="dots"></span><span class="k">despite / in spite of</span></li>
+      </ul>
+    </div>
+    <p class="note"><b>between</b>·<b>among</b> 둘 다 뒤에 <b>복수명사</b>. (between A and B)</p>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>생소하지만 기출 전치사</h3><span class="cnt">16개</span><span class="tag">암기</span></div>
+    <div class="chunk">
+      <div class="ch-h">위치·자격 <span>3</span></div>
+      <ul class="fill">
+        <li><span class="cue">~의 밑에</span><span class="dots"></span><span class="k sm">underneath</span></li>
+        <li><span class="cue">~로서</span><span class="dots"></span><span class="k sm">as</span></li>
+        <li><span class="cue">~후에·그 다음의</span><span class="dots"></span><span class="k sm">following</span></li>
+      </ul>
+    </div>
+    <div class="chunk">
+      <div class="ch-h">~때문에 (전부 동의어) <span>4</span></div>
+      <ul class="fill">
+        <li><span class="cue">1</span><span class="dots"></span><span class="k sm">owing to</span></li>
+        <li><span class="cue">2</span><span class="dots"></span><span class="k sm">due to</span></li>
+        <li><span class="cue">3</span><span class="dots"></span><span class="k sm">because of</span></li>
+        <li><span class="cue">4</span><span class="dots"></span><span class="k sm">on account of</span></li>
+      </ul>
+    </div>
+    <div class="chunk">
+      <div class="ch-h">포함·관하여 <span>4</span></div>
+      <ul class="fill">
+        <li><span class="cue">~을 포함하여</span><span class="dots"></span><span class="k sm">including</span></li>
+        <li><span class="cue">~에 관하여 (1)</span><span class="dots"></span><span class="k sm">regarding</span></li>
+        <li><span class="cue">~에 관하여 (2)</span><span class="dots"></span><span class="k sm">concerning</span></li>
+        <li><span class="cue">~에도 불구하고</span><span class="dots"></span><span class="k">notwithstanding</span></li>
+      </ul>
+    </div>
+    <div class="chunk">
+      <div class="ch-h">조건·결과·고려 <span>5</span></div>
+      <ul class="fill">
+        <li><span class="cue">만일 ~한다면</span><span class="dots"></span><span class="k">in case of</span></li>
+        <li><span class="cue">~할 경우에</span><span class="dots"></span><span class="k">in the event of</span></li>
+        <li><span class="cue">~의 결과로</span><span class="dots"></span><span class="k">as a result of</span></li>
+        <li><span class="cue">~에 비추어·고려하여</span><span class="dots"></span><span class="k sm">in light of</span></li>
+        <li><span class="cue">앞서·보다 빨리</span><span class="dots"></span><span class="k sm">ahead of</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 등위접속사 ===== -->
+<section>
+  <div class="sec-h"><span class="no">PART 2</span><h2>등위접속사 (등접)</h2></div>
+
+  <div class="card">
+    <div class="ttl"><h3>등위접속사 종류</h3><span class="cnt">5+1</span><span class="tag">개념</span></div>
+    <p class="sub">대등한 것끼리 연결(단어·구·절). 종류를 가렸어요.</p>
+    <ul class="fill" style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px 14px">
+      <li><span class="k sm">and</span></li><li><span class="k sm">but</span></li><li><span class="k sm">yet</span></li>
+      <li><span class="k sm">or</span></li><li><span class="k sm">so</span></li><li><span class="k sm">rather than</span></li>
+    </ul>
+    <p class="note"><b>A rather than B</b> = B보다 A / <b>Rather than + 명사·-ing</b> = ~대신 (= instead of).</p>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>등위상관접속사 + 수일치</h3><span class="cnt">6개</span><span class="tag">함정</span></div>
+    <p class="sub">짝 표현 + 동사 수일치. 뜻·동사형태 가렸어요.</p>
+    <table class="pair">
+      <tr><th>상관접속사</th><th>뜻</th><th>수일치</th></tr>
+      <tr><td class="lab">Both A and B</td><td class="cueL"><span class="k sm">A와 B 둘 다</span></td><td><span class="k sm">복수동사</span></td></tr>
+      <tr><td class="lab">Either A or B</td><td class="cueL"><span class="k sm">A 또는 B</span></td><td><span class="k sm">B에 일치</span></td></tr>
+      <tr><td class="lab">Neither A nor B</td><td class="cueL"><span class="k sm">A도 B도 아닌</span></td><td><span class="k sm">B에 일치</span></td></tr>
+      <tr><td class="lab">Not only A but (also) B</td><td class="cueL"><span class="k sm">A뿐만 아니라 B도</span></td><td><span class="k sm">B에 일치</span></td></tr>
+      <tr><td class="lab">B as well as A</td><td class="cueL"><span class="k sm">A뿐만 아니라 B도</span></td><td><span class="k sm">B에 일치</span></td></tr>
+      <tr><td class="lab">Not A but B</td><td class="cueL"><span class="k sm">A가 아니라 B</span></td><td><span class="k sm">B에 일치</span></td></tr>
+    </table>
+    <p class="note">핵심: <b>Both A and B만 복수동사</b>, 나머지는 전부 <b>B에 수일치</b>.</p>
+  </div>
+</section>
+
+<!-- ===== 부사절접속사 ===== -->
+<section>
+  <div class="sec-h"><span class="no">PART 3</span><h2>부사절접속사 (부접)</h2></div>
+
+  <div class="card">
+    <div class="ttl"><h3>전치사 vs 부사절접속사 구분</h3><span class="tag">핵심</span></div>
+    <ul class="rule">
+      <li><span class="b">·</span><span>뒤에 <span class="kw">명사</span>면 전치사 (despite, in spite of) / 뒤에 <span class="kw">절(주어+동사)</span>이면 접속사 (although)</span></li>
+    </ul>
+    <span class="big">⏰ 시간·조건 부사절은 내용이 <b>미래라도 현재시제</b>! (when you call / if she is)</span>
+  </div>
+
+  <div class="card">
+    <div class="ttl"><h3>부사절접속사 의미별</h3><span class="cnt">5뜻</span><span class="tag">암기</span></div>
+    <p class="sub">뜻 보고 접속사 떠올리기.</p>
+    <ul class="fill">
+      <li><span class="cue">시간 (~할 때·후·전·동안)</span><span class="dots"></span><span class="k lg">when, after, before, while, until, as soon as, since, once</span></li>
+      <li><span class="cue">조건 (~라면)</span><span class="dots"></span><span class="k lg">if, unless, as long as, provided that, in case</span></li>
+      <li><span class="cue">이유 (~때문에)</span><span class="dots"></span><span class="k lg">because, since, as, now that</span></li>
+      <li><span class="cue">양보 (비록 ~이지만)</span><span class="dots"></span><span class="k lg">although, though, even though, even if, whereas</span></li>
+      <li><span class="cue">목적·결과 (~하도록)</span><span class="dots"></span><span class="k lg">so that, in order that, so ~ that</span></li>
+    </ul>
+    <p class="note">짝꿍: <b>unless</b> = ~아니라면 / <b>as long as</b> = ~하는 한 / <b>now that</b> = ~이므로 / <b>so 형·부 that</b> = 너무 ~해서 …하다.</p>
+  </div>
+</section>
+
+<footer>made for 찬 · 명동형부 Unit 4 · 뜻 보고 떠올린 뒤 탭</footer>
+</div>
+
+<script>
+  const keys=()=>[...document.querySelectorAll('.k')];
+  document.addEventListener('click',e=>{const k=e.target.closest('.k');if(k)k.classList.toggle('show');});
+  const maskBtn=document.getElementById('maskBtn'),revealBtn=document.getElementById('revealBtn');
+  function setAll(show){keys().forEach(k=>k.classList.toggle('show',show));maskBtn.classList.toggle('on',!show);revealBtn.classList.toggle('on',show);}
+  maskBtn.onclick=()=>setAll(false);revealBtn.onclick=()=>setAll(true);setAll(false);
+</script>
+</body>
+</html>
